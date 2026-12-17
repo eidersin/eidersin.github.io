@@ -1,248 +1,475 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-  <title>Wanderson Teixeira | Data Science</title>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Currículo de Wanderson Teixeira - Estudante de Data Science com experiência em Python, Inteligência Artificial e automação de processos.">
-  <link rel="shortcut icon" href="/curriculo-online.png" />
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <link rel="stylesheet" href='https://fonts.googleapis.com/css?family=Roboto'>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="style.css">
+  <title>Wanderson Teixeira Sousa · AI Specialist</title>
+  <meta name="description" content="AI Specialist. Construo e arquiteto agentes de IA que rodam em produção, não só em demo: arquitetura multiagente, RAG, LLMOps, observabilidade e custo de IA.">
+  <link rel="canonical" href="https://eidersin-github-io.vercel.app/">
+  <meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://eidersin-github-io.vercel.app/">
+  <meta property="og:title" content="Wanderson Teixeira Sousa · AI Specialist">
+  <meta property="og:description" content="Construo e arquiteto agentes de IA que rodam em produção, não só em demo. LangGraph · LLMOps · Governança · Observabilidade.">
+  <meta property="og:image" content="https://eidersin-github-io.vercel.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wanderson Teixeira Sousa, AI Specialist: agentes de IA em produção.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/style.css">
+
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+      raiz.classList.add('js');
+      try { var tema = localStorage.getItem('tema'); if (tema) raiz.dataset.theme = tema; } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Wanderson Teixeira Sousa",
+    "jobTitle": "AI Specialist",
+    "url": "https://eidersin-github-io.vercel.app/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Goiânia", "addressRegion": "GO", "addressCountry": "BR" },
+    "sameAs": [
+      "https://www.linkedin.com/in/dersonts/",
+      "https://github.com/eidersin",
+      "https://learn.microsoft.com/pt-pt/users/wandersonteixeirasousa-6692/"
+    ],
+    "knowsAbout": ["Agentic AI", "AI Architecture", "Multi-Agent Systems", "LangGraph", "RAG", "Model Context Protocol", "LLMOps", "FinOps de IA", "Azure"]
+  }
+  </script>
 </head>
-<body class="w3-light-grey">
-  <div class="w3-content w3-margin-top" style="max-width:1400px;">
-    <div class="w3-row-padding">
-      <div class="w3-third">
-        <div class="w3-white w3-text-grey w3-card-4">
-          <div class="profile-container w3-container">
-            <h2>Perfil Profissional</h2>
-            <div class="profile-img-container" style="padding-top: 20px;">
-              <img src="assets/1702304759317-wanderson-teixeira.png" alt="Wanderson Teixeira" class="profile-img">
-            </div>
-            <div class="profile-name w3-container">
-              <h3>Wanderson Teixeira</h3>
-              <p>Data Science | Python | Inteligência Artificial | SQL | Automação de Processos</p>
-              <div class="redes-sociais">
-                <a href="assets/Wanderson T.SOUSA.pdf" id="downloadLink" download class="btn">Baixar Currículo</a>
-                <a id="shareLink" class="btn" href="#">Compartilhar</a>
-            </div>
-            
-            <script>
-                // Atualiza a URL de compartilhamento
-                function updateShareLink() {
-                    const url = encodeURIComponent(window.location.href);
-                    const text = encodeURIComponent('Confira o currículo de Wanderson Teixeira Sousa!');
-                    
-                    // Configura o link para WhatsApp
-                    const whatsappLink = `https://wa.me/?text=${text}%20${url}`;
-                    
-                    // Atualiza o link de compartilhamento para WhatsApp
-                    document.getElementById('shareLink').href = whatsappLink;
-                    document.getElementById('shareLink').target = "_blank"; // Abre o WhatsApp em uma nova aba
-                }
-            
-                // Chama a função para atualizar o link de compartilhamento
-                document.addEventListener('DOMContentLoaded', function() {
-                    updateShareLink();
-                    updateStats(); // Chama a função para inicializar as estatísticas
-                });
-            </script>
-            
-            
-            </div>
-          </div>
-          <hr>
-          <div class="w3-container">
-            <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-teal"></i>Estudante de Data Science</p>
-            <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>Goiânia - GO</p>
-            <p><a href="https://www.linkedin.com/in/dersonts/"><i class="fa fa-linkedin fa-fw w3-margin-right w3-large w3-text-teal"></i>LinkedIn</a></p>
-            <p><a href="https://github.com/eidersin"><i class="fa fa-github fa-fw w3-margin-right w3-large w3-text-teal"></i>GitHub</a></p>
-            <p><a href="https://wa.link/8qgp5s"><i class="fa fa-phone fa-fw w3-margin-right w3-large w3-text-teal"></i>(62) 9 8317-0101</a></p>
-            <p><a href="mailto:dersonts@gmail.com"><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>dersonts@gmail.com</a></p>
-            <hr>
-            <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Hard Skills</b></p>
-            <div class="skills-container">
-              <p>Python</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">INTERMEDIÁRIO</div>
-              </div>
-              <p>Inteligência Artificial</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">INTERMEDIÁRIO</div>
-              </div>
-              <p>Machine Learning</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:40%">INICIANTE</div>
-              </div>
-              <p>RPA - ETL</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">INTERMEDIÁRIO</div>
-              </div>
-              <p>SQL (Oracle, MySQL, PostgreSQL)</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:30%">INICIANTE</div>
-              </div>
-              <p>HTML, CSS, JavaScript</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:60%">INTERMEDIÁRIO</div>
-              </div>
-              <p>Docker</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">INTERMEDIÁRIO</div>
-              </div>
-              <p>Airflow</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">INTERMEDIÁRIO</div>
-              </div>
-              <p>CrewIA</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:30%">INICIANTE</div>
-              </div>
-              <p>Langflow</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:30%">INICIANTE</div>
-              </div>
-              <p>Windows Server - Linux</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:90%">AVANÇADO</div>
-              </div>
-              <p>Computação em Nuvem</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:60%">INTERMEDIÁRIO</div>
-              </div>
-              <p>Arquitetura e Montagem de Computadores</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:90%">AVANÇADO</div>
-              </div>
-              <p>Instalação e Manutenção de Computadores</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:90%">AVANÇADO</div>
-              </div>
-              <p>Instalação e Configuração de Redes</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:60%">INTERMEDIÁRIO</div>
-              </div>
-              <p>Protocolos de Rede</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">INTERMEDIÁRIO</div>
-              </div>
-            </div>
-            <hr>
-            <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Soft Skills</b></p>
-            <p>Versatilidade para desempenhar funções diversas</p>
-            <div class="w3-light-grey w3-round-xlarge w3-small">
-              <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:90%">AVANÇADO</div>
-            </div>
-            <p>Capacidade de Coordenação e Organização</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">AVANÇADO</div>
-              </div>
-              <p>Proatividade</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:100%">AVANÇADO</div>
-              </div>
-              <p>Comunicação</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">AVANÇADO</div>
-              </div>
-              <p>Trabalho em Equipe</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:90%">AVANÇADO</div>
-              </div>
-              <p>Autodidata</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:100%">AVANÇADO</div>
-              </div>
-              <p>Lógica</p>
-              <div class="w3-light-grey w3-round-xlarge w3-small">
-                <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">AVANÇADO</div>
-              </div>
-            <br>
-          </div>
-        </div><br>
-      </div>
-      <div class="w3-twothird">
-        <div class="w3-container w3-card w3-white w3-margin-bottom">
-          <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-terminal fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Sobre</h2>
-          <p>  
-            Profissional de Data Science e Inteligência Artificial, com experiência em RPA e ETL para automação e integração de dados. Atuo em projetos de Machine Learning (ML) e Deep Learning (DL), aplicando técnicas como regressão linear, k-NN, probabilidade e decision trees. Com conhecimento em Análise de Dados e Business Intelligence (BI), foco em gerar insights que otimizam processos e apoiam decisões estratégicas.</p>
-        </div>
-        <div class="w3-container w3-card w3-white w3-margin-bottom">
-          <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Experiência Profissional</h2>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Desenvolvedor de software | Tahto</b></h5>
-            <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Fevereiro de 2024 - Atual</h6>
-            <p>Atuando em projetos estratégicos, aplico Inteligência Artificial e Data Science para desenvolver soluções eficientes em Python, utilizando bibliotecas como Pandas, Selenium, PyAutoGUI, NumPy e Scikit-learn. Foco em processos ETL e automação RPA, integrando dados via FTP e SFTP, gerenciando e automatizando fluxos de trabalho com Airflow e Jenkins. Também gerencio ambientes virtualizados com Proxmox e Docker, e otimizo consultas em bancos de dados Oracle e PostgreSQL.</p>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Analista de suporte de TI | QWARD Tecnologia</b></h5>
-            <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Agosto de 2022 - Outubro de 2023</h6>
-            <p>Atuei como Analista de Suporte de TI, administrando servidores Windows e Linux, configurando serviços de rede e monitorando sistemas com Zabbix e Grafana. Desenvolvi scripts para automação, implementei soluções de virtualização com Proxmox, e prestei suporte técnico de nível 1 e 2, além de contribuir para a estratégia e documentação da empresa.</p>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b> Gestão de TI e Escrevente | Cartório Silva</b></h5>
-            <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Fevereiro de 2018 - Abril de 2020</h6>
-            <p>Responsável pela gestão de TI, cuidando da manutenção e atualização de hardware e software. Além disso, ofereci suporte técnico para resolver problemas tecnológicos e assegurei o bom funcionamento dos sistemas. Também criei e mantive minutas no sistema Ansata, otimizando a plataforma para atender às necessidades do cartório.</p>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Suboficial e Escrevente | Cartório Antônio do Prado</b></h5>
-            <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Maio de 2013 - Fevereiro 2016</h6>
-            <p>Como suboficial e escrevente, atendi ao público realizando registros de nascimento, casamento e óbito, além de efetuar averbações para a atualização das certidões. Assumi plantões mensais para o registro de óbitos e forneci suporte técnico, incluindo manutenção e assistência para os computadores do cartório.</p>
-            <hr>
-          </div>
-        </div>
-        <div class="w3-container w3-card w3-white">
-          <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Certificados</h2>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Bootcamp Nexa - Fundamentos de IA Generativa e Claude 3</b></h5>
-            <p>Competências: IA, Aprendizado de Máquina, IA Generativa, Introdução à Inteligência Artificial</p>
-            <a href="https://www.dio.me/certificate/KPVOOA6F/"><i class="fa fa-link fa-fw w3-margin-right"></i>Ver Certificado</a>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Inteligência Artificial: eleve sua produtividade e acelere sua carreira</b></h5>
-            <p>Competências: IA, Machine Learning, Aprendizado de Máquina, IA Generativa</p>
-            <a href="https://conquerplus.com.br/certificates/ddfded13-5530-49bb-a35e-2b550aafabba"><i class="fa fa-link fa-fw w3-margin-right"></i>Ver Certificado</a>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Santander Coders 2024 | Data Science</b></h5>
-            <p>Competências: NumPy, IA, Álgebra Linear, ETL (Extração, Transformação e Carregamento), Python, Análise de Dados Estatísticos, Aprendizado de Máquina, Estatística, Introdução a Data Science, Git e Versionamento</p>
-            <a href="https://ada.tech/certificado?code=f7ed1a80-6c52-a4ef-3f0e-e93d8ac92c48"><i class="fa fa-link fa-fw w3-margin-right"></i>Ver Certificado</a>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Descubra o SQL</b></h5>
-            <p>Competências: SQL</p>
-            <a href="https://www.linkedin.com/learning/certificates/63ff984ef89f29063346524dc290fab1a81fa1a42f2cd7c11884647badf4a531"><i class="fa fa-link fa-fw w3-margin-right"></i>Ver Certificado</a>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Lógica de Programação: explore funções e listas</b></h5>
-            <p>Competências: JavaScript, Lógica de Programação, GitHub</p>
-            <hr>
-          </div>
-          <div class="w3-container">
-            <h5 class="w3-opacity"><b>Introdução à Ciência de Dados</b></h5>
-            <p>Competências: IA, ETL (Extração, Transformação e Carregamento), Aprendizado de Máquina</p>
-            <hr>
-          </div>
-        </div>
+
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.57l-.01-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22l-.01 3.29c0 .31.21.69.82.57A12 12 0 0 0 12 .3"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+      <symbol id="i-seta" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+      <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+      <symbol id="i-lua" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-rede" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></symbol>
+      <symbol id="i-busca" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><circle cx="11.5" cy="14.5" r="2.5"/><path d="m13.3 16.3 1.7 1.7"/></symbol>
+      <symbol id="i-medidor" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+      <symbol id="i-pulso" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+      <symbol id="i-camadas" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/></symbol>
+      <symbol id="i-livro" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2Z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7Z"/></symbol>
+      <symbol id="i-jornal" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8Z"/></symbol>
+      <symbol id="i-capelo" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+      <symbol id="i-medalha" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+      <symbol id="i-trofeu" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+      <symbol id="i-globo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <div class="topo__barra container">
+      <a class="marca" href="#inicio" aria-label="Wanderson Teixeira Sousa, início">
+        <img src="/assets/favicon.svg" width="28" height="28" alt="">
+        <span>~/eidersin</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Seções">
+        <a href="#atuacao">Atuação</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#stack">Stack</a>
+        <a href="#formacao">Formação</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+      <div class="topo__acoes">
+        <button class="icone-btn" type="button" id="alternar-tema" aria-label="Alternar para o tema escuro">
+          <svg class="i i--sol" aria-hidden="true"><use href="#i-sol"/></svg>
+          <svg class="i i--lua" aria-hidden="true"><use href="#i-lua"/></svg>
+        </button>
+        <a class="btn btn--pequeno btn--contorno topo__pdf" href="/assets/curriculo-wanderson-sousa.pdf" download>
+          <svg class="i" aria-hidden="true"><use href="#i-download"/></svg> PDF
+        </a>
+        <button class="icone-btn menu-btn" type="button" id="abrir-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+          <svg class="i" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
       </div>
     </div>
-  </div>
-  <footer class="w3-container w3-teal w3-center w3-margin-top">
-    <p>Wanderson Teixeira Sousa</p>
-    <p>Data Science | Python | Inteligência Artificial | SQL | Automação de Processos</p>
-    <p>© 2024</p>
-  </footer>
-  <script src="script.js"></script>
-</body>
+  </header>
 
+  <main id="conteudo">
+    <!-- ===== Início ===== -->
+    <section class="hero container" id="inicio" aria-labelledby="nome">
+      <div class="hero__texto">
+        <p class="rotulo">~/eidersin $ whoami</p>
+        <h1 id="nome">Wanderson Teixeira Sousa</h1>
+        <p class="hero__cargo">AI Specialist <span>· LangGraph · LLMOps · Governança · Observabilidade</span></p>
+        <p class="hero__lead">
+          Construo e arquiteto <strong>agentes de IA que rodam em produção</strong>, não só em demo. Meu trabalho começa
+          onde o protótipo termina: custo, qualidade e confiabilidade.
+        </p>
+        <p class="hero__local"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg> Goiânia, GO · Brasil</p>
+        <div class="hero__acoes">
+          <a class="btn btn--primario" href="https://www.linkedin.com/in/dersonts/" target="_blank" rel="noopener">
+            <svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn
+          </a>
+          <a class="btn btn--contorno" href="https://github.com/eidersin" target="_blank" rel="noopener">
+            <svg class="i" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+          </a>
+          <a class="btn btn--contorno" href="mailto:dersonts@gmail.com">
+            <svg class="i" aria-hidden="true"><use href="#i-mail"/></svg> E-mail
+          </a>
+          <a class="btn btn--contorno" href="/assets/curriculo-wanderson-sousa.pdf" download>
+            <svg class="i" aria-hidden="true"><use href="#i-download"/></svg> Baixar PDF
+          </a>
+        </div>
+        <p class="so-impressao contato-impresso">
+          dersonts@gmail.com · linkedin.com/in/dersonts · github.com/eidersin · eidersin-github-io.vercel.app
+        </p>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <svg class="grafo" viewBox="0 0 400 400">
+          <defs>
+            <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="var(--acento)" stop-opacity=".28"/>
+              <stop offset="1" stop-color="var(--acento)" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="200" cy="200" r="190" fill="url(#halo)"/>
+          <g class="grafo__arestas">
+            <path d="M200 200 L62 70"/><path d="M200 200 L338 70"/>
+            <path d="M200 200 L62 330"/><path d="M200 200 L338 330"/>
+          </g>
+          <g class="grafo__fluxo">
+            <path d="M200 200 L62 70"/><path class="f2" d="M200 200 L338 70"/>
+            <path class="f3" d="M200 200 L338 330"/><path class="f4" d="M200 200 L62 330"/>
+          </g>
+          <g class="grafo__nos">
+            <circle cx="62" cy="70" r="28"/><text x="62" y="75">RAG</text>
+            <circle cx="338" cy="70" r="28"/><text x="338" y="75">MCP</text>
+            <circle cx="62" cy="330" r="28"/><text x="62" y="335">A2A</text>
+            <circle cx="338" cy="330" r="28"/><text x="338" y="335">$/tok</text>
+          </g>
+        </svg>
+        <picture>
+          <source srcset="/assets/foto-wanderson.webp" type="image/webp">
+          <img class="hero__foto" src="/assets/1702304759317-wanderson-teixeira.png" width="400" height="400"
+               alt="" fetchpriority="high">
+        </picture>
+      </div>
+    </section>
+
+    <!-- ===== Agora ===== -->
+    <section class="agora container revelar" aria-label="Agora">
+      <div class="agora__item">
+        <span class="rotulo">construindo</span>
+        <p>Agentes de IA para RH em produção: supervisor em LangGraph, MCP e A2A no Azure.</p>
+      </div>
+      <div class="agora__item">
+        <span class="rotulo">estudando</span>
+        <p><a href="https://learn.microsoft.com/pt-br/collections/mpj2c7t10mw25g?sharingId=D764A34C2BAC8C59" target="_blank" rel="noopener">AI Platform Architect</a>, minha trilha no Microsoft Learn.</p>
+      </div>
+      <div class="agora__item">
+        <span class="rotulo">escrevendo</span>
+        <p><a href="#newsletter">Entrelinhas de IA</a>, um tema de IA por dia, de segunda a sexta.</p>
+      </div>
+    </section>
+
+    <!-- ===== Atuação ===== -->
+    <section class="secao container" id="atuacao" aria-labelledby="t-atuacao">
+      <header class="secao__cabeca revelar">
+        <p class="rotulo">01 · atuação</p>
+        <h2 id="t-atuacao">O que faço hoje</h2>
+        <p class="secao__intro">Em todo projeto, a mesma pergunta: essa solução merece ir para produção, com LLM, com fine-tuning ou com um modelo mais simples?</p>
+      </header>
+      <div class="grade-atuacao">
+        <article class="cartao cartao--destaque revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-rede"/></svg>
+          <h3>Arquitetura multiagente</h3>
+          <p>Um supervisor em LangGraph coordena agentes de domínio. Ajudo a desenhar o fluxo: estratégias de roteamento e decisão, middlewares, guardrails e intervenção humana, com integrações MCP e A2A.</p>
+        </article>
+        <article class="cartao revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-busca"/></svg>
+          <h3>RAG com avaliação contínua</h3>
+          <p>Azure OpenAI e Azure AI Search com busca semântica, baterias de teste automatizadas e guardrails.</p>
+        </article>
+        <article class="cartao revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-medidor"/></svg>
+          <h3>Custo e FinOps de IA</h3>
+          <p>Custo real por agente e por interação, base para a precificação do produto, e arquiteturas híbridas de ML com LLM.</p>
+        </article>
+        <article class="cartao revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-pulso"/></svg>
+          <h3>Observabilidade e LLMOps</h3>
+          <p>Qualidade, latência e custo em produção com Langfuse e LangSmith, em métricas e dashboards.</p>
+        </article>
+        <article class="cartao revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-camadas"/></svg>
+          <h3>Plataforma e engenharia</h3>
+          <p>Azure Container Apps, FastAPI, Terraform e CI/CD, com agentes de código no fluxo do time: revisão automática de PRs e um kit de skills.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Resultados ===== -->
+    <section class="secao container" id="resultados" aria-labelledby="t-resultados">
+      <header class="secao__cabeca revelar">
+        <p class="rotulo">02 · resultados</p>
+        <h2 id="t-resultados">Em números</h2>
+      </header>
+      <ul class="numeros">
+        <li class="numero revelar">
+          <strong>97,6%</strong>
+          <span>de assertividade de um agente RAG de RH em 11.500 interações, com avaliação contínua e guardrails.</span>
+        </li>
+        <li class="numero revelar">
+          <strong>~51%</strong>
+          <span>menos custo projetado com um fluxo híbrido de ML e LLM para detectar mensagens fora de escopo, num estudo A/B de 66 cenários.</span>
+        </li>
+        <li class="numero revelar">
+          <strong>1,4 ms</strong>
+          <span>de resposta do modelo de ML nesse estudo, contra 1,4 s da LLM, com 97,2% de acurácia.</span>
+        </li>
+        <li class="numero revelar">
+          <strong>145</strong>
+          <span>cenários de teste para medir o custo real por agente, que corrigiram estimativas abaixo do custo e embasaram a precificação.</span>
+        </li>
+      </ul>
+
+      <h3 class="subtitulo revelar"><svg class="i" aria-hidden="true"><use href="#i-trofeu"/></svg> Reconhecimentos</h3>
+      <ul class="premios revelar">
+        <li><strong>1º lugar</strong> · Hackathon de agentes de IA, 4ª edição (Plug &amp; Play Agents)</li>
+        <li><strong>Projeto premiado</strong> · Desafio Copilot, 2025</li>
+        <li><strong>Time vencedor</strong> · Hackathon interno</li>
+      </ul>
+    </section>
+
+    <!-- ===== Experiência ===== -->
+    <section class="secao container" id="experiencia" aria-labelledby="t-experiencia">
+      <header class="secao__cabeca revelar">
+        <p class="rotulo">03 · experiência</p>
+        <h2 id="t-experiencia">Trajetória</h2>
+      </header>
+
+      <ol class="linha-tempo">
+        <li class="evento evento--atual revelar">
+          <p class="evento__org">Plataforma multiagente de IA para RH <span class="evento__periodo">1 ano e 8 meses</span></p>
+          <div class="cargo">
+            <div class="evento__cabeca">
+              <h3>AI Specialist</h3>
+              <p class="evento__periodo"><time datetime="2026-04">abr 2026</time> – atual</p>
+            </div>
+            <ul>
+              <li>Arquitetura multiagente em LangGraph: um supervisor coordena os agentes de domínio, e um agente RAG sobre as políticas de RH de cada cliente roda num fluxo separado e mais barato.</li>
+              <li>Integrações entre agentes, ferramentas e sistemas via MCP e A2A, sobre Azure OpenAI, Azure AI Search e Container Apps.</li>
+              <li>Custo real por agente e por interação, medido com uma bateria de 145 cenários: corrigiu estimativas abaixo do custo e serviu de base para a precificação.</li>
+              <li>Observabilidade com Langfuse e estudo A/B entre LLM, ML e fluxo híbrido, com cerca de 51% menos custo projetado.</li>
+            </ul>
+          </div>
+          <div class="cargo">
+            <div class="evento__cabeca">
+              <h3>Artificial Intelligence Developer II</h3>
+              <p class="evento__periodo"><time datetime="2025-09">set 2025</time> – <time datetime="2026-04">abr 2026</time></p>
+            </div>
+            <ul>
+              <li>Agentes RAG com Azure OpenAI e Azure AI Search, com embeddings e busca vetorial semântica.</li>
+              <li>Integrações cliente e servidor no padrão MCP, com estratégias ReAct e Plan-Execute-Verify.</li>
+              <li>Automações que interpretam documentos e geram relatórios estruturados.</li>
+            </ul>
+          </div>
+          <div class="cargo">
+            <div class="evento__cabeca">
+              <h3>Artificial Intelligence Developer</h3>
+              <p class="evento__periodo"><time datetime="2025-05">mai 2025</time> – <time datetime="2025-08">ago 2025</time></p>
+            </div>
+            <ul>
+              <li>Aplicações com LLMs e RAG no Azure (AI Foundry, Azure OpenAI e Azure Machine Learning), com deploy em Docker.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="evento revelar">
+          <p class="evento__org">Tahto <span class="evento__periodo">1 ano e 4 meses</span></p>
+          <div class="cargo">
+            <div class="evento__cabeca">
+              <h3>AI Developer</h3>
+              <p class="evento__periodo"><time datetime="2024-11">nov 2024</time> – <time datetime="2025-05">mai 2025</time></p>
+            </div>
+            <ul>
+              <li>Prompt engineering, RAG e fine-tuning de modelos como Llama 3.1, com PGVector, ChromaDB e PostgreSQL.</li>
+              <li>Pipelines, bases de dados e implantação de soluções de IA em ambientes CentOS, com LM Studio.</li>
+            </ul>
+          </div>
+          <div class="cargo">
+            <div class="evento__cabeca">
+              <h3>Python Developer RPA/ETL</h3>
+              <p class="evento__periodo"><time datetime="2024-02">fev 2024</time> – <time datetime="2024-11">nov 2024</time></p>
+            </div>
+            <ul>
+              <li>Automação de processos e ETL em Python com Pandas, Selenium, PyAutoGUI e Paramiko (FTP e SFTP).</li>
+              <li>Orquestração com Jenkins e Airflow, métricas no Grafana, Docker e fluxos com Langflow.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="evento revelar">
+          <p class="evento__org">Qward Soluções em TI</p>
+          <div class="cargo">
+            <div class="evento__cabeca">
+              <h3>Analista de suporte de TI</h3>
+              <p class="evento__periodo"><time datetime="2022-10">out 2022</time> – <time datetime="2023-09">set 2023</time></p>
+            </div>
+            <ul>
+              <li>Servidores Windows e Linux, serviços de rede e monitoramento com Zabbix e Grafana.</li>
+              <li>Scripts de automação, virtualização com Proxmox e suporte de níveis 1 e 2.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="evento evento--compacto revelar">
+          <p class="evento__org">IUP Imports</p>
+          <div class="evento__cabeca">
+            <h3>Proprietário</h3>
+            <p class="evento__periodo"><time datetime="2020-01">jan 2020</time> – <time datetime="2022-10">out 2022</time></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== Stack ===== -->
+    <section class="secao container" id="stack" aria-labelledby="t-stack">
+      <header class="secao__cabeca revelar">
+        <p class="rotulo">04 · stack</p>
+        <h2 id="t-stack">Ferramentas do dia a dia</h2>
+      </header>
+      <div class="grade-stack">
+        <div class="grupo revelar">
+          <h3>Agentes e IA generativa</h3>
+          <ul class="chips">
+            <li>LangGraph</li><li>LangChain</li><li>MCP</li><li>A2A</li><li>Azure OpenAI</li><li>Azure AI Foundry</li>
+            <li>Azure AI Search</li><li>RAG</li><li>Fine-tuning</li><li>Claude Code</li>
+          </ul>
+        </div>
+        <div class="grupo revelar">
+          <h3>Avaliação e observabilidade</h3>
+          <ul class="chips">
+            <li>Langfuse</li><li>LangSmith</li><li>Guardrails</li><li>Baterias de teste</li><li>Custo por interação</li>
+          </ul>
+        </div>
+        <div class="grupo revelar">
+          <h3>Back-end, dados e front</h3>
+          <ul class="chips">
+            <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>PGVector</li><li>ChromaDB</li><li>Redis</li>
+            <li>Pandas</li><li>scikit-learn</li><li>TypeScript</li><li>React</li>
+          </ul>
+        </div>
+        <div class="grupo revelar">
+          <h3>Infra e DevOps</h3>
+          <ul class="chips">
+            <li>Azure Container Apps</li><li>Terraform</li><li>Docker</li><li>GitHub Actions</li><li>Linux</li>
+            <li>Jenkins</li><li>Airflow</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Formação ===== -->
+    <section class="secao container" id="formacao" aria-labelledby="t-formacao">
+      <header class="secao__cabeca revelar">
+        <p class="rotulo">05 · formação</p>
+        <h2 id="t-formacao">Formação e estudo</h2>
+      </header>
+      <div class="grade-formacao">
+        <article class="cartao revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-capelo"/></svg>
+          <h3>Pós em Engenharia de Implantação de Sistemas de IA Generativa</h3>
+          <p class="cartao__meta">Facint · Data Science Academy · 2026</p>
+        </article>
+        <article class="cartao revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-capelo"/></svg>
+          <h3>CST em Inteligência Artificial</h3>
+          <p class="cartao__meta">Universidade Cruzeiro do Sul · <time datetime="2025-01">jan 2025</time> – <time datetime="2026-12">dez 2026</time></p>
+        </article>
+        <article class="cartao cartao--trilha revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-livro"/></svg>
+          <h3>Trilha atual: AI Platform Architect</h3>
+          <p>Minha coleção no Microsoft Learn, na ordem em que estudo: agentes e Foundry, IA multiagente, LLMOps, Agentic DevOps, arquitetura Azure e custos de cargas de IA.</p>
+          <p class="links-linha">
+            <a class="link-seta" href="https://learn.microsoft.com/pt-br/collections/mpj2c7t10mw25g?sharingId=D764A34C2BAC8C59" target="_blank" rel="noopener">Ver a coleção <svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
+            <a class="link-seta" href="https://learn.microsoft.com/pt-pt/users/wandersonteixeirasousa-6692/" target="_blank" rel="noopener">Perfil no Learn <svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </p>
+        </article>
+        <article class="cartao revelar">
+          <svg class="i i--cartao" aria-hidden="true"><use href="#i-globo"/></svg>
+          <h3>Idiomas</h3>
+          <p>Português nativo. Inglês profissional (EF English Live, 2026). Espanhol em nível limitado.</p>
+        </article>
+      </div>
+
+      <h3 class="subtitulo revelar"><svg class="i" aria-hidden="true"><use href="#i-medalha"/></svg> Certificações</h3>
+      <ul class="certificados revelar">
+        <li><a href="https://www.dio.me/certificate/KPVOOA6F/" target="_blank" rel="noopener">Bootcamp Nexa: Fundamentos de IA Generativa e Claude 3</a> <span>DIO</span></li>
+        <li>Formação Fundamentos de Inteligência Artificial</li>
+        <li>Introdução à Inteligência Artificial</li>
+        <li>Microcurso Introdução a Machine Learning e Redes Neurais</li>
+        <li><a href="https://conquerplus.com.br/certificates/ddfded13-5530-49bb-a35e-2b550aafabba" target="_blank" rel="noopener">Inteligência Artificial: eleve sua produtividade e acelere sua carreira</a> <span>Conquer</span></li>
+        <li><a href="https://ada.tech/certificado?code=f7ed1a80-6c52-a4ef-3f0e-e93d8ac92c48" target="_blank" rel="noopener">Santander Coders 2024: Data Science</a> <span>Ada</span></li>
+        <li>Programando em Python</li>
+        <li><a href="https://www.linkedin.com/learning/certificates/63ff984ef89f29063346524dc290fab1a81fa1a42f2cd7c11884647badf4a531" target="_blank" rel="noopener">Descubra o SQL</a> <span>LinkedIn Learning</span></li>
+        <li>Formação Desenvolvimento Pessoal T7 <span>ONE</span></li>
+      </ul>
+    </section>
+
+    <!-- ===== Newsletter ===== -->
+    <section class="secao container" id="newsletter" aria-labelledby="t-newsletter">
+      <div class="newsletter revelar">
+        <div class="newsletter__texto">
+          <p class="rotulo">06 · newsletter</p>
+          <h2 id="t-newsletter">Entrelinhas de IA</h2>
+          <p>De segunda a sexta, um tema de IA por dia em linguagem clara, do estagiário ao especialista. Com podcast no Spotify.</p>
+        </div>
+        <div class="newsletter__acoes">
+          <a class="btn btn--primario" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7538320486942842880" target="_blank" rel="noopener">
+            <svg class="i" aria-hidden="true"><use href="#i-jornal"/></svg> Assinar no LinkedIn
+          </a>
+          <a class="btn btn--contorno" href="https://www.linkedin.com/newsletters/7538320486942842880/" target="_blank" rel="noopener">
+            Ver as edições <svg class="i" aria-hidden="true"><use href="#i-seta"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container rodape__conteudo">
+      <div>
+        <p class="rodape__titulo">Vamos conversar sobre IA em produção?</p>
+        <p class="rodape__links">
+          <a href="mailto:dersonts@gmail.com">dersonts@gmail.com</a>
+          <a href="https://www.linkedin.com/in/dersonts/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/eidersin" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://learn.microsoft.com/pt-pt/users/wandersonteixeirasousa-6692/" target="_blank" rel="noopener">Microsoft Learn</a>
+        </p>
+      </div>
+      <p class="rodape__nota">© <span id="ano">2026</span> Wanderson Teixeira Sousa · atualizado em dezembro de 2026</p>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
 </html>
